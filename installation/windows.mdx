@@ -1,0 +1,73 @@
+---
+title: "Windows"
+description: "Installer Switch sur Windows 10 ou 11."
+---
+
+<Warning>
+**À lire avant** : sur Windows, Switch s'ouvre et fonctionne (interface, projets, import de sons, connexion Claude), mais la **fabrication des vidéos par l'IA n'est pas encore totalement finie** sur Windows. Pour tester la **génération complète** d'une vidéo, utilise un **Mac** pour l'instant. On te préviendra dès que Windows est prêt de bout en bout.
+</Warning>
+
+## Avant de commencer
+
+En plus des [prérequis](/prerequis) généraux, Windows demande deux outils, installés **une fois** :
+
+<Steps>
+  <Step title="Claude Code pour Windows, connecté">
+    Installe Claude Code et connecte-le à ton compte Claude. Vérifie dans un terminal (PowerShell ou Invite de commandes) :
+    ```bat
+    claude --version
+    ```
+  </Step>
+  <Step title="uv">
+    Installe **uv** (il met en place le moteur vidéo au 1er lancement). Vérifie :
+    ```bat
+    uv --version
+    ```
+  </Step>
+</Steps>
+
+<Note>
+Pas besoin d'installer Node.js : tout le nécessaire est déjà dans l'app.
+</Note>
+
+## Installer
+
+Tu as deux versions. Choisis-en **une** :
+
+<CardGroup cols={2}>
+  <Card title="Installateur (recommandé)" icon="download">
+    `Switch Setup 0.3.0.exe` — installe l'app, crée un raccourci sur le bureau.
+
+    [⬇️ Télécharger l'installateur](https://REMPLACER-LIEN-WIN-SETUP)
+  </Card>
+  <Card title="Version portable" icon="box">
+    `Switch 0.3.0.exe` — s'ouvre **sans installer**, pratique pour tester vite.
+
+    [⬇️ Télécharger la version portable](https://REMPLACER-LIEN-WIN-PORTABLE)
+  </Card>
+</CardGroup>
+
+<Steps>
+  <Step title="Lance le fichier téléchargé">
+    Double-clique dessus. Pour l'installateur, suis les étapes (tu peux choisir le dossier).
+  </Step>
+  <Step title="Passe l'avertissement Windows">
+    Comme l'app n'est pas encore signée, Windows affiche **« Windows a protégé votre PC »**. Clique sur **Informations complémentaires**, puis **Exécuter quand même**. C'est normal (voir [Première ouverture](/premiere-ouverture)).
+  </Step>
+</Steps>
+
+## Au premier démarrage
+
+<Steps>
+  <Step title="Entre ta clé Switch">
+    Colle la clé fournie pour le test.
+  </Step>
+  <Step title="Laisse l'app installer ses outils">
+    Switch met en place le moteur vidéo tout seul (via uv) : **1 à 2 minutes**, avec internet. À ne faire qu'une fois.
+  </Step>
+  <Step title="Tu peux explorer">
+    Interface, projets, import de sons, connexion Claude : tout est là. (La génération vidéo complète arrive bientôt sur Windows.)
+  </Step>
+</Steps>
+
+Un blocage ? → [Dépannage](/depannage).

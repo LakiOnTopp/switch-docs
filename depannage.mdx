@@ -1,0 +1,62 @@
+---
+title: "Dépannage"
+description: "Les galères courantes et comment les régler."
+---
+
+<Note>
+Avant tout : vérifie que **Claude Code est installé et connecté** (`claude --version` doit répondre). 9 fois sur 10, c'est ça.
+</Note>
+
+<AccordionGroup>
+  <Accordion title="« Claude Code n'est pas installé »">
+    Switch a besoin de Claude Code pour fonctionner. Installe-le, connecte-toi à ton compte Claude, puis vérifie dans un terminal :
+    ```bash
+    claude --version
+    ```
+    Une version doit s'afficher. Ensuite, **ferme et rouvre Switch**.
+  </Accordion>
+
+  <Accordion title="Le premier lancement est long ou semble bloqué">
+    C'est normal : au tout premier démarrage, Switch installe ses outils vidéo (**1 à 2 minutes**), et il faut **internet**. Laisse-le finir sans fermer l'app.
+
+    Si ça échoue : vérifie ta connexion (un réseau d'entreprise ou un VPN restrictif peut bloquer le téléchargement), puis relance l'app. Sur **Windows**, assure-toi que **uv** est bien installé (`uv --version`).
+  </Accordion>
+
+  <Accordion title="L'app refuse de s'ouvrir au premier lancement">
+    C'est l'avertissement de sécurité (app pas encore signée), pas un bug. Suis la page [Première ouverture](/premiere-ouverture) :
+    - Mac : clic droit → **Ouvrir**, ou la commande `xattr` si « endommagé ».
+    - Windows : **Informations complémentaires → Exécuter quand même**.
+  </Accordion>
+
+  <Accordion title="Pas de voix sur ma vidéo">
+    La voix est optionnelle et vient de **toi** :
+    - soit tu relies **ElevenLabs** à ton Claude,
+    - soit tu **importes ton propre fichier audio** dans l'app.
+
+    Choisis l'une des deux et relance la vidéo.
+  </Accordion>
+
+  <Accordion title="Mes plans sont dessinés, pas en vraie vidéo">
+    C'est normal **sans Higgsfield** : Switch dessine alors tous les plans lui-même. Pour avoir des plans en vraie vidéo animée, relie **Higgsfield** à ton Claude (bouton **Connexions**, en haut à droite). Higgsfield reste optionnel.
+  </Accordion>
+
+  <Accordion title="Ma clé Switch est refusée">
+    Vérifie que tu as collé la clé **exacte** qu'on t'a donnée (sans espace avant/après), et que tu es **connecté à internet**. Si ça persiste, redemande-nous une clé.
+  </Accordion>
+
+  <Accordion title="Sur Windows, la vidéo ne se fabrique pas">
+    Connu : sur Windows, l'app s'ouvre et répond, mais la **génération vidéo complète n'est pas encore finie**. Pour tester une vidéo de bout en bout, utilise un **Mac** pour l'instant. On te préviendra dès que Windows est prêt.
+  </Accordion>
+
+  <Accordion title="Après une mise à jour, l'app ne s'ouvre plus (Mac)">
+    Rejoue la commande de la page [Première ouverture](/premiere-ouverture) :
+    ```bash
+    xattr -dr com.apple.quarantine /Applications/Switch.app
+    ```
+    puis rouvre Switch.
+  </Accordion>
+</AccordionGroup>
+
+## Toujours bloqué ?
+
+Note **ce que tu faisais**, **le message exact** affiché, et ton système (Mac Apple Silicon / Mac Intel / Windows), et envoie-nous ça. Une capture d'écran aide beaucoup.

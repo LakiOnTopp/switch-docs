@@ -1,0 +1,42 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Switch",
+  "description": "Installer Switch pour les testeurs — Mac et Windows, pas à pas.",
+  "colors": {
+    "primary": "#FF6A00",
+    "light": "#FF8A3D",
+    "dark": "#FF6A00"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Démarrer",
+        "pages": ["index", "prerequis"]
+      },
+      {
+        "group": "Installation",
+        "pages": [
+          "installation/mac-apple-silicon",
+          "installation/mac-intel",
+          "installation/windows"
+        ]
+      },
+      {
+        "group": "Aide",
+        "pages": ["premiere-ouverture", "depannage"]
+      }
+    ]
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Télécharger",
+      "href": "https://REMPLACER-PAGE-TELECHARGEMENT"
+    }
+  },
+  "footer": {
+    "socials": {}
+  }
+}

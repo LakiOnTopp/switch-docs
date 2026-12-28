@@ -1,0 +1,70 @@
+---
+title: "Mac Apple Silicon (M1 / M2 / M3 / M4)"
+description: "Installer Switch sur un Mac à puce Apple."
+---
+
+<Note>
+Pour les Mac avec **puce Apple** (M1, M2, M3, M4…). Pas sûr ? Menu  → **À propos de ce Mac** : tu dois voir « Puce Apple M… ». Sinon, va sur [Mac Intel](/installation/mac-intel).
+</Note>
+
+## Avant de commencer
+
+Vérifie les [prérequis](/prerequis) — surtout **Claude Code installé et connecté**.
+
+## Installer
+
+<Steps>
+  <Step title="Télécharge le fichier .dmg">
+    [⬇️ Télécharger Switch pour Mac (.dmg)](https://REMPLACER-LIEN-MAC-DMG)
+
+    Le même fichier marche pour Apple Silicon **et** Intel.
+  </Step>
+  <Step title="Ouvre le .dmg">
+    Double-clique sur le fichier téléchargé. Une fenêtre s'ouvre avec l'icône **Switch**.
+  </Step>
+  <Step title="Glisse Switch dans Applications">
+    Fais glisser l'icône **Switch** sur le dossier **Applications** affiché dans la fenêtre.
+  </Step>
+  <Step title="Première ouverture">
+    Ouvre Switch depuis le dossier **Applications**. Au premier lancement, macOS peut refuser — c'est normal, suis la section juste en dessous.
+  </Step>
+</Steps>
+
+## Première ouverture (important sur Apple Silicon)
+
+Comme l'app n'est pas encore signée par Apple, tu peux voir **« Switch est endommagé et ne peut pas être ouvert »** ou **« impossible de vérifier… »**. L'app n'a rien, c'est juste la sécurité de macOS. Le contournement le plus fiable :
+
+<Steps>
+  <Step title="Ouvre le Terminal">
+    Dans Spotlight (loupe en haut à droite, ou ⌘ + Espace), tape **Terminal** et ouvre-le.
+  </Step>
+  <Step title="Colle cette ligne puis Entrée">
+    ```bash
+    xattr -dr com.apple.quarantine /Applications/Switch.app
+    ```
+    Cette commande enlève juste le « drapeau de téléchargement » que macOS pose sur l'app. Elle ne touche à rien d'autre.
+  </Step>
+  <Step title="Rouvre Switch">
+    Double-clique sur Switch dans **Applications** : cette fois il s'ouvre.
+  </Step>
+</Steps>
+
+<Tip>
+Tu préfères sans Terminal ? Essaie d'abord : **clic droit** sur Switch → **Ouvrir** → **Ouvrir**. Si ça affiche quand même « endommagé », utilise la commande ci-dessus (c'est fréquent sur les Mac Apple Silicon). Toutes les variantes sont détaillées sur [Première ouverture](/premiere-ouverture).
+</Tip>
+
+## Au premier démarrage
+
+<Steps>
+  <Step title="Entre ta clé Switch">
+    Colle la clé fournie pour le test.
+  </Step>
+  <Step title="Laisse l'app installer ses outils">
+    Switch met en place le moteur vidéo tout seul : **1 à 2 minutes**, avec internet. À ne faire qu'une fois.
+  </Step>
+  <Step title="C'est prêt">
+    Tu peux créer ton premier projet. Besoin d'une voix ou de Higgsfield ? Voir [Prérequis](/prerequis) (les deux sont optionnels).
+  </Step>
+</Steps>
+
+Un blocage ? → [Dépannage](/depannage).

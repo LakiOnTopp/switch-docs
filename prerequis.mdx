@@ -1,0 +1,62 @@
+---
+title: "Prérequis"
+description: "Ce qu'il te faut avant d'installer Switch."
+---
+
+Switch tourne **sur ta machine, avec tes comptes**. Voici ce qui est obligatoire et ce qui est optionnel.
+
+## Obligatoire
+
+<Steps>
+  <Step title="Claude Code installé et connecté">
+    C'est le moteur de Switch : sans lui, **rien ne se génère**. Installe **Claude Code** et connecte-le à ton compte Claude une fois.
+
+    Pour vérifier qu'il est prêt, ouvre un terminal et tape :
+
+    ```bash
+    claude --version
+    ```
+
+    Si une version s'affiche, c'est bon. Sinon, installe Claude Code puis connecte-toi.
+
+    <Note>
+    Il faut un **compte Claude payant** (Pr&nbsp;/ Max, ou API avec crédits). Il n'y a pas de version 100 % gratuite pour ça — c'est le cerveau de l'app.
+    </Note>
+  </Step>
+  <Step title="Une connexion internet au premier lancement">
+    La toute première ouverture installe automatiquement les outils vidéo. Compte **1 à 2 minutes** et reste connecté à internet pendant ce temps.
+  </Step>
+  <Step title="Ta clé Switch">
+    La clé qu'on t'a donnée pour le test. Tu la colles dans l'app au démarrage.
+  </Step>
+</Steps>
+
+## Optionnel
+
+<CardGroup cols={2}>
+  <Card title="La voix" icon="microphone">
+    Deux possibilités, au choix :
+    - **ElevenLabs** relié à ton Claude (voix IA), ou
+    - **ton propre fichier audio** importé dans l'app (gratuit).
+
+    Tu n'es donc pas obligé de payer ElevenLabs.
+  </Card>
+  <Card title="Higgsfield" icon="clapperboard">
+    Sert à avoir quelques plans en **vraie vidéo animée**. **Totalement optionnel** : sans lui, Switch **dessine lui-même** tous les plans. L'app marche à 100 % sans.
+  </Card>
+</CardGroup>
+
+<Warning>
+**Windows uniquement** : en plus de Claude Code, installe **uv** (il met en place le moteur vidéo au 1er lancement). Détails sur la page [Windows](/installation/windows).
+</Warning>
+
+## Résumé
+
+| Élément | Obligatoire&nbsp;? | Note |
+| --- | --- | --- |
+| Claude Code connecté | ✅ Oui | Le moteur de l'app |
+| Internet (1er lancement) | ✅ Oui | 1 à 2 min d'installation |
+| Clé Switch | ✅ Oui | Fournie pour le test |
+| ElevenLabs | ➖ Non | Ou importe ta propre voix |
+| Higgsfield | ➖ Non | Sinon tout est dessiné |
+| uv | ✅ (Windows) | Inutile sur Mac |

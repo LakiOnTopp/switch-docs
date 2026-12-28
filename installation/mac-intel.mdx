@@ -1,0 +1,68 @@
+---
+title: "Mac Intel"
+description: "Installer Switch sur un Mac à processeur Intel."
+---
+
+<Note>
+Pour les Mac plus anciens, à **processeur Intel**. Pas sûr ? Menu  → **À propos de ce Mac** : tu dois voir « Processeur Intel ». Si tu vois « Puce Apple M… », va sur [Mac Apple Silicon](/installation/mac-apple-silicon).
+</Note>
+
+## Avant de commencer
+
+Vérifie les [prérequis](/prerequis) — surtout **Claude Code installé et connecté**.
+
+## Installer
+
+<Steps>
+  <Step title="Télécharge le fichier .dmg">
+    [⬇️ Télécharger Switch pour Mac (.dmg)](https://REMPLACER-LIEN-MAC-DMG)
+
+    C'est le même fichier que pour les Mac Apple Silicon.
+  </Step>
+  <Step title="Ouvre le .dmg">
+    Double-clique sur le fichier téléchargé.
+  </Step>
+  <Step title="Glisse Switch dans Applications">
+    Fais glisser l'icône **Switch** sur le dossier **Applications**.
+  </Step>
+  <Step title="Première ouverture">
+    Ouvre Switch depuis **Applications**. macOS peut demander une confirmation au premier lancement — voir juste en dessous.
+  </Step>
+</Steps>
+
+## Première ouverture
+
+L'app n'est pas encore signée par Apple, donc macOS affiche **« Switch ne peut pas être ouvert, car il provient d'un développeur non identifié »**. C'est normal. Sur Mac Intel, le plus simple :
+
+<Steps>
+  <Step title="Clic droit sur l'app">
+    Dans **Applications**, fais un **clic droit** (ou Ctrl + clic) sur **Switch**.
+  </Step>
+  <Step title="Ouvrir">
+    Choisis **Ouvrir**, puis **Ouvrir** dans la fenêtre qui apparaît. macOS retient ton choix : les fois suivantes, un double-clic suffit.
+  </Step>
+</Steps>
+
+<Tip>
+Si ça affiche plutôt **« endommagé »**, ouvre le Terminal et colle :
+```bash
+xattr -dr com.apple.quarantine /Applications/Switch.app
+```
+puis rouvre Switch. Toutes les variantes sont sur [Première ouverture](/premiere-ouverture).
+</Tip>
+
+## Au premier démarrage
+
+<Steps>
+  <Step title="Entre ta clé Switch">
+    Colle la clé fournie pour le test.
+  </Step>
+  <Step title="Laisse l'app installer ses outils">
+    Switch met en place le moteur vidéo tout seul : **1 à 2 minutes**, avec internet. À ne faire qu'une fois.
+  </Step>
+  <Step title="C'est prêt">
+    Crée ton premier projet. Voix et Higgsfield sont optionnels — voir [Prérequis](/prerequis).
+  </Step>
+</Steps>
+
+Un blocage ? → [Dépannage](/depannage).

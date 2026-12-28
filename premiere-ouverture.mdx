@@ -1,0 +1,72 @@
+---
+title: "Première ouverture"
+description: "Passer l'avertissement au tout premier lancement (c'est normal)."
+---
+
+<Note>
+Switch n'est **pas encore signé** par Apple / Microsoft. Au premier lancement, ton système affiche donc un avertissement de sécurité. **L'app n'a rien** — c'est juste la protection par défaut quand un éditeur n'est pas encore reconnu. Voici comment passer, selon ton système.
+</Note>
+
+<Tabs>
+  <Tab title="Mac">
+    Selon ton Mac, tu verras l'un de ces deux messages.
+
+    <AccordionGroup>
+      <Accordion title="« Développeur non identifié » — le plus courant">
+        <Steps>
+          <Step title="Clic droit sur l'app">
+            Dans **Applications**, clic droit (ou Ctrl + clic) sur **Switch**.
+          </Step>
+          <Step title="Ouvrir">
+            Choisis **Ouvrir**, puis confirme **Ouvrir**. macOS retient ton choix : ensuite, double-clic normal.
+          </Step>
+        </Steps>
+
+        Autre méthode : après le refus, va dans **Réglages Système → Confidentialité et sécurité**, descends tout en bas et clique **Ouvrir quand même**.
+      </Accordion>
+
+      <Accordion title="« Switch est endommagé et ne peut pas être ouvert » — surtout sur Apple Silicon">
+        Ce message trompeur arrive quand macOS a posé un « drapeau de téléchargement » sur l'app. On l'enlève en une ligne :
+
+        <Steps>
+          <Step title="Ouvre le Terminal">
+            Spotlight (⌘ + Espace) → tape **Terminal** → Entrée.
+          </Step>
+          <Step title="Colle cette commande puis Entrée">
+            ```bash
+            xattr -dr com.apple.quarantine /Applications/Switch.app
+            ```
+          </Step>
+          <Step title="Rouvre Switch">
+            Depuis **Applications**. Cette fois il s'ouvre.
+          </Step>
+        </Steps>
+
+        <Tip>Si tu as installé Switch ailleurs que dans Applications, remplace le chemin par l'emplacement réel de `Switch.app`.</Tip>
+      </Accordion>
+    </AccordionGroup>
+  </Tab>
+
+  <Tab title="Windows">
+    <Accordion title="« Windows a protégé votre PC » (SmartScreen)">
+      <Steps>
+        <Step title="Informations complémentaires">
+          Dans la fenêtre bleue, clique sur **Informations complémentaires**.
+        </Step>
+        <Step title="Exécuter quand même">
+          Un bouton **Exécuter quand même** apparaît : clique dessus.
+        </Step>
+      </Steps>
+    </Accordion>
+
+    <Accordion title="L'antivirus bloque ou met en quarantaine">
+      Comme l'app n'est pas encore signée, un antivirus peut la signaler par excès de prudence. Autorise **Switch** (ou l'installateur) dans ton antivirus, puis relance. En cas de doute pendant le test, télécharge toujours Switch depuis le lien officiel qu'on t'a donné.
+    </Accordion>
+  </Tab>
+</Tabs>
+
+<Warning>
+Ne télécharge Switch que depuis le **lien officiel** qu'on t'a transmis pour le test. Ne contourne ces avertissements que pour **ce** fichier-là.
+</Warning>
+
+Une fois passé, reprends au **premier démarrage** de ta page d'installation ([Mac Apple Silicon](/installation/mac-apple-silicon), [Mac Intel](/installation/mac-intel), [Windows](/installation/windows)).
